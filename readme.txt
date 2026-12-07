@@ -9,7 +9,7 @@ Stable tag: 1.5.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Easily add Categories and Tags to WordPress Pages.
+Organize Pages with the same Categories and Tags as your Posts, and show them in your archives. No settings, just activate.
 
 == Description ==
 
@@ -82,8 +82,6 @@ Yes. Since version 1.5.2, Page Categorizer adds Pages to the post types already 
 = Version 1.5.2 =
 * Fixed: Post types added to Category and Tag archives by themes or other plugins no longer get removed
 * Fixed: Pages now show on Tag archives opened by Tag ID (for example ?tag_id=5)
-* Fixed: Support forum link now points to the Page Categorizer forum
-* Fixed: FAQ now correctly explains that Pages share the same Categories and Tags as Posts
 * Tidied code formatting and added inline documentation
 * Updated plugin name, tags, icon and banners
 * WordPress 7.2 compatibility test passed
