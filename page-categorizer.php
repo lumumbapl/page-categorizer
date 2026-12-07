@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Page Categorizer: Categories and Tags for Pages
- * Plugin URI:        https://lumumbas-blog.co.ke/page-categorizer-just-hit-100-active-installs/
+ * Plugin URI:        https://wordpress.org/plugins/page-categorizer/
  * Description:       Easily add Categories and Tags to Pages. Simply activate and visit the Page Edit screen.
  * Version:           1.5.2
  * Requires at least: 6.0
